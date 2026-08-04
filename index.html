@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brew Haven — Cinematic Coffee Experience</title>
+<meta name="description" content="An ultra-premium coffee house: artisan roasts, a candlelit lounge, and a menu built for connoisseurs."/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container" data-page="home">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 hidden md:flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto left-0 right-0" id="top-nav">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<ul class="flex items-center gap-8">
+<li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" aria-current="page" href="index.html">Home</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="menu.html">Menu</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="about.html">About</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="gallery.html">Gallery</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">Reservations</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="private-events.html">Private Events</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="contact.html">Contact</a></li>
+</ul>
+<a class="magnetic-btn px-6 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em] hover:bg-secondary/10 transition-colors" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</nav>
+<!-- Mobile top bar -->
+<div class="md:hidden flex justify-between items-center px-margin-mobile py-4 fixed top-0 w-full z-50 glass-panel">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle menu" class="text-primary p-2" id="mobile-menu-toggle">
+<span class="hamburger" id="hamburger-icon"><span></span><span></span><span></span></span>
+</button>
+</div>
+<!-- Mobile fullscreen menu -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
+<a aria-current="page" href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reservations.html">Reservations</a><a href="private-events.html">Private Events</a><a href="contact.html">Contact</a>
+<a class="magnetic-btn mt-4 px-8 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</div>
+<main class="w-full relative">
+<!-- Hero Section -->
+<section class="relative w-full h-screen flex flex-col justify-center items-center overflow-hidden">
+<!-- Background Shader -->
+<!-- STITCH_THREEJS_START:ANIMATION_7 class="absolute inset-0 w-full h-full z-0 opacity-80" -->
+<div class="absolute inset-0 w-full h-full z-0 opacity-80" style="display:block;">
+<script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+<div id="threejs-container-ANIMATION_7" style="width:100%;height:100%"></div>
+<script>
+(function() {
+  const container = document.getElementById('threejs-container-ANIMATION_7');
+  const devicePixelRatio = window.devicePixelRatio || 1;
+  const width = container.clientWidth || window.innerWidth;
+const height = container.clientHeight || window.innerHeight;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
+const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+renderer.setSize(width, height);
+container.appendChild(renderer.domElement);
+
+// Create a stylized Coffee Cup
+const cupGroup = new THREE.Group();
+
+// Cup body
+const cupGeometry = new THREE.CylinderGeometry(0.5, 0.35, 0.8, 32);
+const cupMaterial = new THREE.MeshPhongMaterial({ color: 0x6F4E37 }); // Primary Coffee Color
+const cup = new THREE.Mesh(cupGeometry, cupMaterial);
+cupGroup.add(cup);
+
+// Cup handle
+const handleGeometry = new THREE.TorusGeometry(0.2, 0.05, 16, 100, Math.PI);
+const handleMaterial = new THREE.MeshPhongMaterial({ color: 0x6F4E37 });
+const handle = new THREE.Mesh(handleGeometry, handleMaterial);
+handle.position.x = 0.45;
+handle.rotation.z = Math.PI / 2;
+cupGroup.add(handle);
+
+// Steam particles
+const particles = new THREE.BufferGeometry();
+const particleCount = 20;
+const posArray = new Float32Array(particleCount * 3);
+
+for(let i = 0; i < particleCount * 3; i++) {
+    posArray[i] = (Math.random() - 0.5) * 0.5;
+}
+
+particles.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+const particleMaterial = new THREE.PointsMaterial({
+    size: 0.02,
+    color: 0xFFFFFF,
+    transparent: true,
+    opacity: 0.5
+});
+const particleMesh = new THREE.Points(particles, particleMaterial);
+particleMesh.position.y = 0.5;
+cupGroup.add(particleMesh);
+
+scene.add(cupGroup);
+
+const light = new THREE.DirectionalLight(0xFFFFFF, 1);
+light.position.set(5, 5, 5);
+scene.add(light);
+scene.add(new THREE.AmbientLight(0x404040));
+
+camera.position.z = 2;
+
+function animate() {
+    requestAnimationFrame(animate);
+    cupGroup.rotation.y += 0.01;
+    
+    // Steam animation
+    const positions = particleMesh.geometry.attributes.position.array;
+    for(let i = 1; i < particleCount * 3; i += 3) {
+        positions[i] += 0.005;
+        if(positions[i] > 0.5) positions[i] = 0;
+    }
+    particleMesh.geometry.attributes.position.needsUpdate = true;
+    
+    renderer.render(scene, camera);
+}
+
+window.addEventListener('resize', () => {
+    const w = container.clientWidth || window.innerWidth;
+    const h = container.clientHeight || window.innerHeight;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+});
+
+animate();
+})();
+</script>
+</div>
+<!-- STITCH_THREEJS_END:ANIMATION_7 -->
+<!-- Content Overlay -->
+<div class="relative z-10 flex flex-col items-center text-center px-margin-mobile md:px-margin-desktop mt-20 md:mt-0">
+<!-- 3D Element -->
+<div class="w-64 h-64 md:w-96 md:h-96 mb-8 relative pointer-events-none">
+<!-- STITCH_SHADER_START:ANIMATION_8 class="absolute inset-0 w-full h-full" -->
+<div class="absolute inset-0 w-full h-full" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_8" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_8');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+varying vec2 v_texCoord;
+uniform float u_time;
+uniform vec2 u_resolution;
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Create a subtle smoke/steam effect using noise and time
+    float noise = sin(uv.x * 10.0 + u_time * 0.5) * cos(uv.y * 8.0 - u_time * 0.3);
+    noise += sin(uv.x * 20.0 - u_time * 1.2) * cos(uv.y * 15.0 + u_time * 0.8) * 0.5;
+    
+    // Colors derived from the 'Cinematic Noir' palette
+    vec3 colorA = vec3(0.059, 0.059, 0.059); // #0F0F0F (Background)
+    vec3 colorB = vec3(0.435, 0.306, 0.216); // #6F4E37 (Primary Coffee)
+    vec3 colorC = vec3(0.15, 0.1, 0.08); // Darker roast blend
+    
+    float mixFactor = uv.y + noise * 0.15;
+    vec3 finalColor = mix(colorA, mix(colorB, colorC, uv.x), mixFactor * 0.5);
+    
+    // Add a slight vignette
+    float vignette = 1.0 - length(uv - 0.5) * 1.2;
+    finalColor *= vignette;
+    
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_8 -->
+</div>
+<h1 class="font-display-mobile text-display-mobile md:font-display-lg md:text-display-lg text-primary mb-6 max-w-4xl drop-shadow-2xl">
+                    Crafting Every Cup Like Art.
+                </h1>
+<p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant max-w-2xl mb-12">
+                    Experience a sanctuary where heritage meets modern luxury. An ultra-premium gallery for the coffee connoisseur.
+                </p>
+<button class="magnetic-btn bg-primary-container text-on-primary font-label-caps text-label-caps uppercase tracking-[0.1em] px-8 py-4 rounded-full shadow-[0_0_20px_rgba(234,189,160,0.3)] hover:shadow-[0_0_30px_rgba(234,189,160,0.5)] transition-shadow" data-nav="menu.html">
+<span class="magnetic-btn-inner">Explore Menu</span>
+</button>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-10 flex flex-col items-center gap-2 opacity-50 animate-pulse">
+<span class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-outline">Scroll</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-outline to-transparent"></div>
+</div>
+</section>
+<!-- The Art of Roasting Section (Image 5) -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<!-- Text Content -->
+<div class="md:col-span-5 flex flex-col items-start z-10 order-2 md:order-1 mt-12 md:mt-0">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-12 h-[1px] bg-secondary"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.1em]">Heritage</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-6">
+                        The Master Roasters
+                    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                        Our beans are sourced from the most exclusive micro-lots globally. Every batch is treated not as a commodity, but as a delicate canvas. We employ temperature profiling techniques that extract profound, hidden notes from within the bean, ensuring a cup of unparalleled depth.
+                    </p>
+<button class="magnetic-btn group flex items-center gap-2 text-primary hover:text-secondary transition-colors" data-nav="about.html">
+<span class="font-label-caps text-label-caps uppercase tracking-[0.1em] magnetic-btn-inner">Discover the Process</span>
+<span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</button>
+</div>
+<!-- Image Container -->
+<div class="md:col-span-7 relative z-0 order-1 md:order-2">
+<div class="relative rounded-2xl overflow-hidden deep-shadow aspect-[4/3] md:aspect-auto md:h-[600px] w-full">
+<img alt="A cinematic view of a barista expertly pouring steamed milk into a latte art design, surrounded by a dark, moody coffee shop environment with warm, glowing Edison bulbs in the background, steam rising, conveying a premium craftsmanship aesthetic." class="object-cover w-full h-full transform hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0kNf3O121yLGa2Tao_3tonybAcCj_eL3n_CElyvpBpzYzN-OQGzqTmj700hsEyDQIFiDV6EpHDrp5OrXhN0f_g_4akYyXnMDZCKTXC5lWka8LDkkARwFwSip-AmsHqo3VlHi81LCXzSzrMTo76nFTs92MJU2Mer3pj3Diq1uyP8H_UTjpS2UMVxvzOpN-QPCC7afulJeuRwng--TQZz3Rhyk4_tU55y0SpxAZ35pX6qcnv3SGja4"/>
+<!-- Glass Overlay Element -->
+<div class="absolute bottom-6 left-6 glass-panel px-6 py-4 rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">local_cafe</span>
+<div>
+<p class="font-label-caps text-[10px] text-outline uppercase tracking-widest">Current Roast</p>
+<p class="font-body-md text-primary">Ethiopian Yirgacheffe</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="sophisticated-divider"></div>
+</div>
+<!-- Featured Menu Section (Image 4) -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap relative">
+<div class="text-center mb-20 flex flex-col items-center">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.1em] mb-4 block">Signature Collections</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary max-w-2xl">
+                    Curated Elegance in a Glass
+                </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="glass-panel rounded-2xl overflow-hidden group cursor-pointer h-[500px] flex flex-col relative">
+<div class="h-3/5 w-full overflow-hidden">
+<img alt="A luxurious Espresso Martini presented in an elegant cut-crystal coupe glass, sitting on a dark marble countertop with gold accents. A small golden plate holding dark chocolate squares and scattered coffee beans rests beside it. Warm, dramatic lighting highlights the cocktail's foam." class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHrTFR7Q7xC-VJ1gYgeWq5GcJ1fWU2xYcX_NbfznNLFnQw9aNsHirBAwRaLt_nNHtUEtmsFFfQWbBu6OuMM-4vWasDXkLjKLDVrJJFCV2E_8lTTu5p79cpOzWKEVaXtHzjXEXHtrYwL4xLM7HtdLTda1kdmsbydkhuGFaB0QGcsTujlBTBrD_vbMQ5Q6BBG3WInIwR0OsiPqMB1qts-jgEwS_Ck_FxcIerYwUmUo3dKu4faY_Kmbw"/>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between relative z-10 bg-gradient-to-t from-surface-container-high to-transparent">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] leading-[32px] text-primary">Espresso Martini</h3>
+<span class="font-label-caps text-secondary">$24</span>
+</div>
+<p class="font-body-md text-[14px] text-on-surface-variant line-clamp-2">Cold-drip reserve espresso, premium vodka, Madagascar vanilla bean infusion.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 border border-secondary rounded-full font-label-caps text-[10px] text-secondary uppercase">Signature</span>
+<span class="px-3 py-1 border border-outline rounded-full font-label-caps text-[10px] text-outline uppercase">Evening</span>
+</div>
+</div>
+</div>
+<!-- Card 2 (Placeholder structure for visual balance) -->
+<div class="glass-panel rounded-2xl overflow-hidden group cursor-pointer h-[500px] flex flex-col relative md:translate-y-12">
+<div class="h-3/5 w-full overflow-hidden bg-surface-container-highest">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-110 transition-transform duration-700 opacity-60 mix-blend-luminosity" data-alt="A macro shot of a pour-over coffee dripping slowly through a delicate glass V60 cone into a minimalist carafe, set against a dark, moody background with subtle directional light highlighting the amber liquid." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBfwN76ijZRzK6WCbgtGZphtlqHnowfQ_Lgmkn0QKFZq4tRmksLesliBQoMysFZgnqyywj94yTtPyE23J52pmnbk9xnbNqNXd3Gd4QyDSekxTf9VvwyYKx_LZzZH_Art1WVSRmPtsnaTDJ16S0wfJv2BMKue2I9EkOSh29vUsPsKGp4P9tcwEBUoAucQL3x2MoN3nVKWMxF7d4AkRtddra4Yi550fTE4vaKVLdiAg45l46tOCAd5O4')"></div>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between relative z-10 bg-gradient-to-t from-surface-container-high to-transparent">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] leading-[32px] text-primary">Geisha Pour Over</h3>
+<span class="font-label-caps text-secondary">$32</span>
+</div>
+<p class="font-body-md text-[14px] text-on-surface-variant line-clamp-2">Panama Geisha varietal, delicate floral notes of jasmine and bergamot.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 border border-secondary rounded-full font-label-caps text-[10px] text-secondary uppercase">Rare Roast</span>
+</div>
+</div>
+</div>
+<!-- Card 3 (Placeholder structure for visual balance) -->
+<div class="glass-panel rounded-2xl overflow-hidden group cursor-pointer h-[500px] flex flex-col relative">
+<div class="h-3/5 w-full overflow-hidden bg-surface-container-highest">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-110 transition-transform duration-700 opacity-60 mix-blend-luminosity" data-alt="An elegant affogato dessert featuring a perfectly round scoop of vanilla bean gelato sitting in a dark ceramic bowl, with a shot of rich, dark espresso being poured over it from a small brass pitcher, moody lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCiQaBupeuTjGzG3eXbrohVbXT0d0bG-bmjLtxgMlZt_2F6Ow0YwUJlXrLDA41CyHnrJQwyY78UcxEzZsyY6u_pqdkVyVuBd0hvrOpCumyKRVsf5G-y6A4wX1C8lTMirP9H5kFgIagYtip7Nv6X2Sxwi4lViZUfNMrUin1gNFnv-meiJoQOGkDSJIb1gc0mg6uDS28kZ-AU495m2qFWV2fQZKyK7bNoQDQchkZZR8Hn1K9xyCUgZTY')"></div>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between relative z-10 bg-gradient-to-t from-surface-container-high to-transparent">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[24px] leading-[32px] text-primary">Affogato Royale</h3>
+<span class="font-label-caps text-secondary">$18</span>
+</div>
+<p class="font-body-md text-[14px] text-on-surface-variant line-clamp-2">Tahitian vanilla bean gelato drowned in a double shot of our house ristretto.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 border border-outline rounded-full font-label-caps text-[10px] text-outline uppercase">Dessert</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center mt-20">
+<button class="magnetic-btn border border-primary text-primary px-10 py-4 rounded-full font-label-caps text-label-caps uppercase tracking-[0.1em] hover:bg-primary/5 transition-colors" data-nav="menu.html">
+<span class="magnetic-btn-inner">View Full Menu</span>
+</button>
+</div>
+</section>
+<!-- Divider -->
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="sophisticated-divider"></div>
+</div>
+<!-- Interior Showcase Section (Image 6) -->
+<section class="w-full py-section-gap relative">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-12 flex flex-col md:flex-row justify-between items-end gap-6">
+<div class="max-w-xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.1em] mb-4 block">The Atmosphere</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+                        A Space Designed for Pause
+                    </h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-md md:text-right">
+                    Immerse yourself in an environment crafted for sensory elevation. Dark woods, subtle brass accents, and an intimate ambiance.
+                </p>
+</div>
+<!-- Full Bleed Image with Overlay -->
+<div class="w-full h-[70vh] relative group overflow-hidden">
+<img alt="A wide, cinematic shot of a luxury coffee lounge interior at night. Features dark wood paneling, plush velvet seating, sleek low tables with small candles, and a beautifully illuminated back bar. Rain streaks the large floor-to-ceiling windows, creating a cozy, exclusive atmosphere." class="w-full h-full object-cover transform group-hover:scale-[1.02] transition-transform duration-[2s] ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWOO0jFJc8lJsYkiT0idNI9-4ZWcr-Ub2Gqh1LW3IjqR6jxtTsfRPqOcPXoPhV3PKQO-wJDXJFxrTuQpc7iuC0fm5Lu3WozqWcCTL_t7icKy3OdwZg0lcO9Cx8XUq_98sOnqwDOj0_ozjkE7mGb8xf4YR12jiOIxOf1Ob1nA7TlMcoKe9Um37D4BPNLCrLUoCkr19CdOr1PZUCofMFR359IGh0xahHdKLR13fXnmiTvQaOFu3AmaU"/>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent"></div>
+<!-- Floating Info Card -->
+<div class="absolute bottom-12 left-margin-mobile md:left-margin-desktop glass-panel p-8 rounded-2xl max-w-sm">
+<h3 class="font-headline-md text-[24px] text-primary mb-2">The Velvet Lounge</h3>
+<p class="font-body-md text-[14px] text-on-surface-variant mb-6">Available for private tastings and intimate gatherings after dusk.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-caps text-label-caps uppercase tracking-widest hover:text-primary transition-colors" href="private-events.html">
+                        Inquire Now <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main><!-- Footer -->
+<footer class="w-full border-t border-white/5 bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-gutter gap-gutter max-w-container-max mx-auto w-full">
+<a class="font-display-lg text-headline-md text-primary" href="index.html">Brew Haven</a>
+<ul class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Careers</a></li>
+</ul>
+<div class="font-body-md text-[12px] text-on-surface-variant opacity-60">© 2024 Brew Haven. Crafted for the connoisseur.</div>
+</div>
+</footer>
+<!-- Lightbox (used on the Gallery page; harmless elsewhere) -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+<span class="material-symbols-outlined" id="lightbox-close" role="button" tabindex="0" aria-label="Close preview">close</span>
+<img id="lightbox-img" alt=""/>
+</div>
+<script src="js/main.js"></script>
+
+</body>
+</html>

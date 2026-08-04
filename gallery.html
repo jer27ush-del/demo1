@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery — Brew Haven</title>
+<meta name="description" content="A curated gallery of Brew Haven's craft, interiors, and the people behind every cup."/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container" data-page="gallery">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 hidden md:flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto left-0 right-0" id="top-nav">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<ul class="flex items-center gap-8">
+<li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="index.html">Home</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="menu.html">Menu</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="about.html">About</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" aria-current="page" href="gallery.html">Gallery</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">Reservations</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="private-events.html">Private Events</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="contact.html">Contact</a></li>
+</ul>
+<a class="magnetic-btn px-6 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em] hover:bg-secondary/10 transition-colors" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</nav>
+<!-- Mobile top bar -->
+<div class="md:hidden flex justify-between items-center px-margin-mobile py-4 fixed top-0 w-full z-50 glass-panel">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle menu" class="text-primary p-2" id="mobile-menu-toggle">
+<span class="hamburger" id="hamburger-icon"><span></span><span></span><span></span></span>
+</button>
+</div>
+<!-- Mobile fullscreen menu -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a aria-current="page" href="gallery.html">Gallery</a><a href="reservations.html">Reservations</a><a href="private-events.html">Private Events</a><a href="contact.html">Contact</a>
+<a class="magnetic-btn mt-4 px-8 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</div>
+<main class="flex-grow pt-[120px]">
+<!-- Header Section -->
+<header class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto text-center flex flex-col items-center">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-4 block px-4 py-1 border border-secondary-container rounded-full inline-block">Visual Journey</span>
+<h1 class="font-display-mobile md:font-display-lg text-display-mobile md:text-display-lg text-on-surface mb-6 max-w-4xl">Art in Every Pour.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                A cinematic exploration of our craft, our space, and the community that brings Brew Haven to life.
+            </p>
+</header>
+<!-- Gallery Filters -->
+<div class="px-margin-mobile md:px-margin-desktop mb-12 flex justify-center space-x-6">
+<button aria-pressed="true" class="font-label-caps text-label-caps uppercase tracking-widest text-primary filter-btn" data-filter="all">All</button>
+<button aria-pressed="false" class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 nav-link filter-btn" data-filter="brew">The Brew</button>
+<button aria-pressed="false" class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 nav-link filter-btn" data-filter="space">The Space</button>
+<button aria-pressed="false" class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 nav-link filter-btn" data-filter="people">The People</button>
+</div>
+<div class="sophisticated-divider max-w-container-max mx-auto mb-16"></div>
+<!-- Masonry Grid -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-section-gap">
+<div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+<!-- Central Feature Image (Using provided DATA placeholder) -->
+<div class="masonry-item relative group w-full mb-6 glass-panel rounded-xl overflow-hidden break-inside-avoid shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-category="space">
+<img alt="Gallery Collage" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcY8Ou46aGG7BM3BPiGXlYbzojKbQl0W3FQC5B5JkAAEWcgLV_TU-K31qSf4HcYfAduA7RUEpsktIOX7hfEckR3w2zAX5p9VDgEt4bAL-cpe8FY-S2uX-6ciKOqKM3wMkU0KJrLKGtIlk0RCblhvzryRu8b_0LXTuZY31Z78UCjvezQCCB8gRvm-c2tscUMW2EQMPU7MUWTTv105_LVVLEpfz8l1t-57vhWAnqsKpaHqj47l16cMc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-2">The Brew</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Curated Collection</h3>
+</div>
+</div>
+</div>
+<!-- Gallery Image 1 -->
+<div class="masonry-item relative group w-full mb-6 break-inside-avoid" data-category="brew">
+<img class="w-full h-auto object-cover rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.3)]" data-alt="A close-up, cinematic shot of espresso dripping from a high-end chrome portafilter into a matte black ceramic cup. Rich, golden crema is forming. The lighting is moody and dramatic, with a warm spotlight highlighting the liquid against a dark, out-of-focus background. Sophisticated coffee shop aesthetic, dark mode style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMer5EkSlSoHBky1ALnpPlsddktUVlwYWtOz3_79X4MVyE3NVIbFx8Ad9yOpx7mG69xzYPuIMvTAD24BsCsbwHuT2DseAZoXFt3f7PjjtmVrCPqXS-GGxpzl6mggplzkAvTpnNiyAhWBqzCw5tOijD6JtSNfy2wKlP_8CUME7rAVrH1DXW71Lrxbpebp7ojgBbMAtknvBi1xplblU9ib_8m3aEv5KIa9nBJyF2XT1XLanJ5klphVw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6 rounded-xl">
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-2">The Brew</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Perfect Extraction</h3>
+</div>
+</div>
+</div>
+<!-- Gallery Image 2 -->
+<div class="masonry-item relative group w-full mb-6 break-inside-avoid" data-category="space">
+<img class="w-full h-[500px] object-cover rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.3)]" data-alt="Wide architectural shot of a modern, minimalist coffee shop interior at dusk. Dark wood panels, warm amber lighting from minimalist pendant lamps, and sleek concrete floors. In the center, a gleaming brass espresso machine sits on a dark marble counter. The mood is calm, luxurious, and inviting. Dark aesthetic with gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy3Xz4JMg4oirGd9UfP_1XlemHxP_BiJoX8pSlSJPb0XgWNt1Emp8TmRcodfSuwkaFTkl7MDdXxDB7gArUEmeBA4OIDnDgDCCxW9ukQoxWUwTBT0PXMy5QIWsrPtwaYusqDe91deMmd3qv0ohqAmLaB51xaDbH7VgTdR4uHhjPPT_e7_lRkLiq1gBI0SZK1RihjrnsylZhVsCWJ_ePUbnVlHOatYD7tHqasjMtbiWzQznid__8dPw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6 rounded-xl">
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-2">The Space</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Sanctuary</h3>
+</div>
+</div>
+</div>
+<!-- Gallery Image 3 -->
+<div class="masonry-item relative group w-full mb-6 break-inside-avoid" data-category="people">
+<img class="w-full h-auto object-cover rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.3)]" data-alt="A skilled barista pouring intricate latte art into a dark ceramic mug. The focus is tightly on their hands, the milk pitcher, and the contrasting white milk blending with the dark espresso. Ambient low-light setting with a warm, intimate glow emphasizing the craftsmanship. High-end, premium coffee culture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0wB9CAVe20K7hVFoCwIZB7q4joxIZpBhkuAWV_ghwm91hcuLcv28ULhkGdwh8cssK6_wttQmADE-92x57mn4rYe52AsP9tb4-obSrx4hThHoX3XOSttADBo0OyiwsTzMz0ssCHuFR0Y4EfHscBcECWVJxMztBjiY5pVpeZBwfm3DRzhX2cofhVdjbliDwaMOGDdOJyuwx352JnI74e9ZkAOvpOSv7_IaU3xxAdaFVtfbEaJapMRs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6 rounded-xl">
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-2">The People</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">The Artisan</h3>
+</div>
+</div>
+</div>
+<!-- Gallery Image 4 -->
+<div class="masonry-item relative group w-full mb-6 break-inside-avoid" data-category="brew">
+<img class="w-full h-[400px] object-cover rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.3)]" data-alt="Macro photography of roasted coffee beans resting on a rough, dark slate surface. A single, soft light source creates deep shadows and highlights the oily, rich texture of the beans. The color palette consists of deep browns, blacks, and subtle warm highlights. Elegant and sensory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC03PnzxpxfOqZMoloiKqYQUmBeZXxTAVyyMaQoWHG_n2Mpf4Nvpd2j51-pchkKlFEPx-RsCJIgdGC_kj5QKfv8n3pfRgKn-72P8qbOEGtxP9lYWaT4uDzI2AhchqZpZrJkfhBpjpIsAsyvmPNrLEDWLnbTrDFAsh7Z_Z4YI7YqYqhPXRQYoFOEI787fRSWVs_U_xYc1erBnlLCb0EU4nzVU4Xb43vjqoC4UXUD73gLrMbW1gJ1EUk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6 rounded-xl">
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-2">The Brew</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Raw Elements</h3>
+</div>
+</div>
+</div>
+<!-- Gallery Image 5 -->
+<div class="masonry-item relative group w-full mb-6 break-inside-avoid" data-category="people">
+<img class="w-full h-[600px] object-cover rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.3)]" data-alt="A stylish couple enjoying coffee at a small, dark wooden table in a dimly lit, high-end cafe. They are silhouetted against a softly glowing window. The atmosphere is intimate and cinematic, with moody shadows and a warm, inviting glow. Luxury lifestyle aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAorqyOm-l_QaNnrqVtDPyj9p8sJA14d2CEkYbqK93RBXYOOLKtgNsBWNRB7Mtb0XOt8o1rnuNYqcPaEPqh48dSqiWnRraBMROZC9PFPhvPRoMZaWTSzsCN6mr--b6LIUlufhSCSC-jRrdjXucfNFu8kKaWWZwJSATygr4fC0DHF1kxAh34LlkYLFfxoeXV8d-V78iKEmDKmvbKPz8ByWJoWHAmrBG3tDB6Tl412PgdpMmsBFGDPDE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6 rounded-xl">
+<div>
+<p class="font-label-caps text-label-caps uppercase tracking-widest text-primary mb-2">The People</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Moments Shared</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="sophisticated-divider max-w-container-max mx-auto"></div>
+</main><!-- Footer -->
+<footer class="w-full border-t border-white/5 bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-gutter gap-gutter max-w-container-max mx-auto w-full">
+<a class="font-display-lg text-headline-md text-primary" href="index.html">Brew Haven</a>
+<ul class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Careers</a></li>
+</ul>
+<div class="font-body-md text-[12px] text-on-surface-variant opacity-60">© 2024 Brew Haven. Crafted for the connoisseur.</div>
+</div>
+</footer>
+<!-- Lightbox (used on the Gallery page; harmless elsewhere) -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+<span class="material-symbols-outlined" id="lightbox-close" role="button" tabindex="0" aria-label="Close preview">close</span>
+<img id="lightbox-img" alt=""/>
+</div>
+<script src="js/main.js"></script>
+
+</body>
+</html>

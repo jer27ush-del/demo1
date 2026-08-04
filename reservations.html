@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reservations — Brew Haven</title>
+<meta name="description" content="Reserve your table at Brew Haven for an evening of artisan coffee and cinematic ambiance."/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container" data-page="reservations">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 hidden md:flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto left-0 right-0" id="top-nav">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<ul class="flex items-center gap-8">
+<li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="index.html">Home</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="menu.html">Menu</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="about.html">About</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="gallery.html">Gallery</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" aria-current="page" href="reservations.html">Reservations</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="private-events.html">Private Events</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="contact.html">Contact</a></li>
+</ul>
+<a class="magnetic-btn px-6 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em] hover:bg-secondary/10 transition-colors" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</nav>
+<!-- Mobile top bar -->
+<div class="md:hidden flex justify-between items-center px-margin-mobile py-4 fixed top-0 w-full z-50 glass-panel">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle menu" class="text-primary p-2" id="mobile-menu-toggle">
+<span class="hamburger" id="hamburger-icon"><span></span><span></span><span></span></span>
+</button>
+</div>
+<!-- Mobile fullscreen menu -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a aria-current="page" href="reservations.html">Reservations</a><a href="private-events.html">Private Events</a><a href="contact.html">Contact</a>
+<a class="magnetic-btn mt-4 px-8 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</div>
+<main class="flex-grow flex flex-col pt-32">
+<!-- Hero Section -->
+<section class="relative min-h-[60vh] flex items-center justify-center px-margin-mobile md:px-margin-desktop py-section-gap overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-background/60 z-10"></div>
+<div class="w-full h-full bg-cover bg-center bg-no-repeat absolute inset-0" data-alt="A wide cinematic shot of a luxury cafe interior at night, dramatic moody lighting, dark wood paneling, glowing amber accents, sophisticated patrons in the background, out of focus deep background, high resolution photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZAK3tmbWJjcbMn-OTkyo6_yn3jHieaINYI48gJj3__e8NnLMQsUZhlbM5wqtOfp11V3BHtTnNGDDBjcAAHXKgGRCvGA0hSGOGkKS3znd1UHWu0KSpBi7r11X8JAm32jlyQpXSgPj1YDASdxDBGHRQGUZTIWC8YHQax28DanLbWy0N29Y9mFiSHLnjB0BNVpQS3aDId07pYeecHM6LvhLoqnKjFTmRZAe673gSxVs4zz033BtVPUE')"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl mx-auto flex flex-col items-center gap-8">
+<span class="border border-secondary text-secondary font-label-caps text-label-caps px-4 py-1.5 rounded-full uppercase tracking-widest bg-background/50 backdrop-blur-sm">Experience</span>
+<h1 class="font-display-lg text-display-mobile md:text-display-lg text-on-surface">Secure a Table at the Haven</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Join us for an unparalleled sensory journey. Reserve your moment of crafted perfection in our dark, serene gallery.</p>
+</div>
+</section>
+<!-- Reservation Layout -->
+<section class="relative z-20 px-margin-mobile md:px-margin-desktop pb-section-gap -mt-24 max-w-container-max mx-auto w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Main Booking Form (Glass Card) -->
+<div class="lg:col-span-8 glass-panel rounded-xl p-8 md:p-12 shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+<h2 class="font-headline-md text-headline-md text-primary mb-8 border-b border-white/10 pb-4">Reserve Your Experience</h2>
+<form class="flex flex-col gap-8 js-form" data-success-message="Your table is requested. A confirmation email is on its way — we look forward to hosting you." id="reservation-form" novalidate="novalidate">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Guest Name</label>
+<input class="input-underline w-full font-body-lg text-body-lg focus:ring-0" name="guest_name" placeholder="John Doe" required="required" type="text"/>
+<span class="field-error">Please complete this field.</span></div>
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Email Address</label>
+<input class="input-underline w-full font-body-lg text-body-lg focus:ring-0" name="email" placeholder="john@example.com" required="required" type="email"/>
+<span class="field-error">Please complete this field.</span></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Date</label>
+<input class="input-underline w-full font-body-lg text-body-lg focus:ring-0 bg-transparent" name="date" required="required" type="date"/>
+<span class="field-error">Please complete this field.</span></div>
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Time</label>
+<input class="input-underline w-full font-body-lg text-body-lg focus:ring-0 bg-transparent" name="time" required="required" type="time"/>
+<span class="field-error">Please complete this field.</span></div>
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Guests</label>
+<select class="input-underline w-full font-body-lg text-body-lg focus:ring-0 bg-transparent appearance-none" name="guests">
+<option class="bg-surface-container text-on-surface" value="1">1 Guest</option>
+<option class="bg-surface-container text-on-surface" selected="" value="2">2 Guests</option>
+<option class="bg-surface-container text-on-surface" value="3">3 Guests</option>
+<option class="bg-surface-container text-on-surface" value="4">4 Guests</option>
+<option class="bg-surface-container text-on-surface" value="5+">5+ Guests</option>
+</select>
+<span class="field-error">Please complete this field.</span></div>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Special Requests</label>
+<textarea class="input-underline w-full font-body-lg text-body-lg focus:ring-0 resize-none" name="notes" placeholder="Dietary requirements, celebrations, seating preferences..." rows="3"></textarea>
+</div>
+<div class="pt-6">
+<button class="w-full bg-primary-container text-on-primary-container font-label-caps text-label-caps uppercase tracking-[0.1em] py-4 rounded-full hover:bg-inverse-primary hover:text-white transition-colors duration-300 magnetic-btn flex items-center justify-center gap-2 js-form-submit" type="submit">
+<span class="btn-text">Confirm Reservation</span>
+<span class="material-symbols-outlined text-sm btn-text">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Side Info Panel (Velvet Lounge) -->
+<div class="lg:col-span-4 flex flex-col gap-gutter">
+<!-- Velvet Lounge Card -->
+<div class="glass-panel rounded-xl overflow-hidden shadow-xl flex flex-col h-full relative group cursor-pointer">
+<div class="h-48 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center absolute inset-0 group-hover:scale-110 transition-transform duration-700" data-alt="A close up of an intricate crystal glass holding a dark coffee cocktail on a black marble bar top. A small gold spoon and dark chocolate squares rest nearby. Dramatic lighting highlights the texture of the glass. Elegant atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3WtYiikP9ALOVuQvugxSyFBJHA7-EIaxWCPYze4sIxWfvNYVI8EDrm_HY0_sFYzXHvDAZui0QXILmAUBmyYVwIQlisO6mHHCDXFPxDoGqdekCye_-v4im8JJPWCNnUHD0DdDw4uxScyx-QK_tyuJhwSENx7MmRGcXJCYvV5Nj9ZHg5Hhg3TOwYb6YI3EbfzDCPVfQlhMTrYDdZqK69tf2cYdedhGrqtKif-lzwo66qE5S57i30wQ')"></div>
+<div class="absolute top-4 right-4 z-20">
+<span class="border border-secondary text-secondary font-label-caps text-label-caps px-3 py-1 rounded-full uppercase tracking-widest text-[10px] bg-background/50 backdrop-blur-sm">Exclusive</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow bg-surface-container/30 relative z-10">
+<h3 class="font-headline-md text-2xl text-primary mb-4">Velvet Lounge</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-grow">For those seeking the pinnacle of our craft. Enquire about private tastings and omakase coffee experiences led by our Master Roaster.</p>
+<a class="inline-flex items-center gap-2 text-secondary font-label-caps text-label-caps uppercase tracking-widest group-hover:text-primary transition-colors" href="contact.html">
+                                Enquire Now
+                                <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Contact Info Card -->
+<div class="glass-panel rounded-xl p-8 shadow-xl">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-6 border-b border-white/5 pb-2">Direct Contact</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary opacity-70">location_on</span>
+<div>
+<p class="font-body-md text-on-surface">124 Heritage Lane</p>
+<p class="font-body-md text-on-surface-variant text-sm">Artisan District, NY 10012</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary opacity-70">call</span>
+<p class="font-body-md text-on-surface">+1 (555) 019-8372</p>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary opacity-70">mail</span>
+<p class="font-body-md text-on-surface">concierge@brewhaven.com</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main><!-- Footer -->
+<footer class="w-full border-t border-white/5 bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-gutter gap-gutter max-w-container-max mx-auto w-full">
+<a class="font-display-lg text-headline-md text-primary" href="index.html">Brew Haven</a>
+<ul class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Careers</a></li>
+</ul>
+<div class="font-body-md text-[12px] text-on-surface-variant opacity-60">© 2024 Brew Haven. Crafted for the connoisseur.</div>
+</div>
+</footer>
+<!-- Lightbox (used on the Gallery page; harmless elsewhere) -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+<span class="material-symbols-outlined" id="lightbox-close" role="button" tabindex="0" aria-label="Close preview">close</span>
+<img id="lightbox-img" alt=""/>
+</div>
+<script src="js/main.js"></script>
+
+</body>
+</html>

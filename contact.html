@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact — Brew Haven</title>
+<meta name="description" content="Get in touch with Brew Haven for reservations, private events, wholesale, and general inquiries."/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container" data-page="contact">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 hidden md:flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto left-0 right-0" id="top-nav">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<ul class="flex items-center gap-8">
+<li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="index.html">Home</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="menu.html">Menu</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="about.html">About</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="gallery.html">Gallery</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">Reservations</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="private-events.html">Private Events</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" aria-current="page" href="contact.html">Contact</a></li>
+</ul>
+<a class="magnetic-btn px-6 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em] hover:bg-secondary/10 transition-colors" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</nav>
+<!-- Mobile top bar -->
+<div class="md:hidden flex justify-between items-center px-margin-mobile py-4 fixed top-0 w-full z-50 glass-panel">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle menu" class="text-primary p-2" id="mobile-menu-toggle">
+<span class="hamburger" id="hamburger-icon"><span></span><span></span><span></span></span>
+</button>
+</div>
+<!-- Mobile fullscreen menu -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reservations.html">Reservations</a><a href="private-events.html">Private Events</a><a aria-current="page" href="contact.html">Contact</a>
+<a class="magnetic-btn mt-4 px-8 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</div>
+<main class="flex-grow pt-[120px] pb-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section -->
+<div class="text-center mb-section-gap pt-24">
+<h1 class="font-display-mobile text-display-mobile md:font-display-lg md:text-display-lg text-on-surface mb-6">Reach Out</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">We invite you to connect with us. Whether it's to reserve a table for an intimate evening or to inquire about our curated roasts.</p>
+</div>
+<!-- Bento Contact Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Info & Form (Left 7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-gutter">
+<!-- Contact Details Card -->
+<div class="glass-panel p-8 rounded-xl flex flex-col sm:flex-row gap-8 justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Visit Us</h3>
+<p class="text-on-surface-variant">124 Heritage Lane<br/>Artisan District, NY 10012</p>
+</div>
+<div class="flex flex-col gap-4">
+<div>
+<h3 class="font-headline-md text-[24px] text-on-surface mb-1">Call</h3>
+<p class="text-on-surface-variant">+1 (212) 555-0199</p>
+</div>
+<div>
+<h3 class="font-headline-md text-[24px] text-on-surface mb-1">Email</h3>
+<p class="text-on-surface-variant">concierge@brewhaven.com</p>
+</div>
+</div>
+</div>
+<!-- Contact Form Card -->
+<div class="glass-panel p-8 rounded-xl flex-grow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Send a Message</h2>
+<form class="flex flex-col gap-8 js-form" data-success-message="Message sent — thank you for reaching out. We typically reply within one business day." id="contact-form" novalidate="novalidate">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2">Name</label>
+<input class="input-glass pb-2 w-full" name="name" placeholder="Your full name" required="required" type="text"/>
+<span class="field-error">Please complete this field.</span></div>
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2">Email</label>
+<input class="input-glass pb-2 w-full" name="email" placeholder="you@example.com" required="required" type="email"/>
+<span class="field-error">Please complete this field.</span></div>
+</div>
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2">Inquiry Type</label>
+<select class="input-glass pb-2 w-full bg-transparent appearance-none" name="inquiry_type">
+<option class="bg-surface text-on-surface">General Inquiry</option>
+<option class="bg-surface text-on-surface">Private Event</option>
+<option class="bg-surface text-on-surface">Wholesale</option>
+</select>
+<span class="field-error">Please complete this field.</span></div>
+<div class="flex flex-col form-field">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2">Message</label>
+<textarea class="input-glass pb-2 w-full resize-none h-32" name="message" placeholder="How can we assist you?" required="required"></textarea>
+<span class="field-error">Please complete this field.</span></div>
+<button class="magnetic-btn self-start bg-primary-container text-on-primary-container font-label-caps text-label-caps uppercase tracking-widest px-10 py-4 rounded hover:bg-opacity-90 js-form-submit" type="submit">Send Inquiry</button>
+</form>
+</div>
+</div>
+<!-- Map & Socials (Right 5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Map Placeholder -->
+<div class="glass-panel rounded-xl overflow-hidden h-[400px] lg:h-auto lg:flex-grow relative group">
+<img alt="Map Location" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-700" data-alt="A stylized, highly aesthetic dark mode map of New York's Artisan District. The map uses a minimalist palette of deep charcoal, muted gold, and soft warm whites to highlight streets. A subtle glowing marker indicates a location. Cinematic lighting, ultra-premium editorial style, no text labels." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzk700FCA2Rn6WClDyA70kGr_gJokI2vOvFEwGA7ss4PldVpV0JiWHwrChHMlc__IRem4TPQB5MNjfmoD3iqztCrRU8ogON_mxpXXCZ0MzmBOoxcgcBtG7kUv56sjs5kBs-AM4jIK3mtRYCr85BXlAfYzb-DWDpxuzFrySFoY7i2ouDzxqqTALOLfFpknstepQ3gDisKPHh6VPACYxXyK7eENwEq6WoejADbI6Q43lggOKXyv4I3Y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Get Directions</span>
+</div>
+</div>
+</div>
+<!-- Social Links -->
+<div class="glass-panel p-8 rounded-xl flex justify-around items-center">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 p-2" href="#">
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Instagram</span>
+</a>
+<div class="w-px h-8 bg-gradient-to-b from-transparent via-outline-variant to-transparent"></div>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 p-2" href="#">
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Facebook</span>
+</a>
+<div class="w-px h-8 bg-gradient-to-b from-transparent via-outline-variant to-transparent"></div>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 p-2" href="#">
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Twitter</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main><!-- Footer -->
+<footer class="w-full border-t border-white/5 bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-gutter gap-gutter max-w-container-max mx-auto w-full">
+<a class="font-display-lg text-headline-md text-primary" href="index.html">Brew Haven</a>
+<ul class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Careers</a></li>
+</ul>
+<div class="font-body-md text-[12px] text-on-surface-variant opacity-60">© 2024 Brew Haven. Crafted for the connoisseur.</div>
+</div>
+</footer>
+<!-- Lightbox (used on the Gallery page; harmless elsewhere) -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+<span class="material-symbols-outlined" id="lightbox-close" role="button" tabindex="0" aria-label="Close preview">close</span>
+<img id="lightbox-img" alt=""/>
+</div>
+<script src="js/main.js"></script>
+
+</body>
+</html>

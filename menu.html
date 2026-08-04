@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu | Brew Haven</title>
+<meta name="description" content="Explore Brew Haven's menu of rare-roast espresso, pour overs, and signature evening cocktails."/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container" data-page="menu">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 hidden md:flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto left-0 right-0" id="top-nav">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<ul class="flex items-center gap-8">
+<li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="index.html">Home</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" aria-current="page" href="menu.html">Menu</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="about.html">About</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="gallery.html">Gallery</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">Reservations</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="private-events.html">Private Events</a></li><li><a class="nav-link text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase tracking-[0.1em]" href="contact.html">Contact</a></li>
+</ul>
+<a class="magnetic-btn px-6 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em] hover:bg-secondary/10 transition-colors" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</nav>
+<!-- Mobile top bar -->
+<div class="md:hidden flex justify-between items-center px-margin-mobile py-4 fixed top-0 w-full z-50 glass-panel">
+<a class="font-display-lg text-headline-md text-primary tracking-tighter" href="index.html">Brew Haven</a>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle menu" class="text-primary p-2" id="mobile-menu-toggle">
+<span class="hamburger" id="hamburger-icon"><span></span><span></span><span></span></span>
+</button>
+</div>
+<!-- Mobile fullscreen menu -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
+<a href="index.html">Home</a><a aria-current="page" href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reservations.html">Reservations</a><a href="private-events.html">Private Events</a><a href="contact.html">Contact</a>
+<a class="magnetic-btn mt-4 px-8 py-3 border border-secondary rounded-full text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em]" href="reservations.html">
+<span class="magnetic-btn-inner">Reserve Table</span>
+</a>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background z-10"></div>
+<img alt="Hero Background" class="w-full h-full object-cover object-center filter brightness-75 grayscale-[20%]" data-alt="Cinematic wide shot of dark roasted coffee beans falling in slow motion against a pitch-black background. dramatic rim lighting highlights the rich oily texture of the beans. warm amber glow from below. ultra high definition luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv48n0ZXpbLU2dlodeccVDxlqQPi-LkF3nzRnyJ9l26amTM6vYnUOltIbK5iueBIg0ugcIkPeR77ipHwvI6EOrFqM3eQ10wv7tk0fwqRwvK2mGPIDEcxVT7WC_L8c7MSI3NT-QTciFOrRQ4Bs5_jwBTe72bxmdHdpFyr8DU0eKQf2fM6BpJFlMSqhrM4imlqjmkqwukBLWQmLVWFX8ZV5Gz-UyJOagn1mek9XzAkGyPk0RBEJPOR0"/>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop mt-20">
+<span class="inline-block border border-secondary text-secondary px-4 py-1 rounded-full font-label-caps text-label-caps uppercase tracking-[0.1em] mb-6">
+                    Our Offerings
+                </span>
+<h1 class="font-display-mobile md:font-display-lg text-display-mobile md:text-display-lg text-primary mb-6 drop-shadow-2xl">
+                    The Signature Collection
+                </h1>
+<p class="font-body-md text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    A curated selection of the world's most exclusive beans, meticulously roasted and masterfully crafted into liquid art.
+                </p>
+</div>
+</section>
+<div class="sophisticated-divider"></div>
+<!-- Menu Categories -->
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<!-- Category 1: Rare Roasts -->
+<section class="mb-section-gap relative">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<div class="lg:col-span-4 sticky top-32 mb-12 lg:mb-0">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Rare Roasts</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                            Sourced from remote micro-lots, these single-origin expressions are roasted in small batches to preserve their delicate terroir. Served exclusively as precision pour-overs or ristretto.
+                        </p>
+<img alt="Pour Over" class="w-full h-64 object-cover rounded-xl border border-white/10 shadow-2xl glass-card hidden lg:block" data-alt="A macro shot of a sophisticated pour-over coffee setup. steaming hot water being poured from a matte black gooseneck kettle into a glass dripper. dark, moody background with subtle warm tungsten lighting highlighting the rich amber color of the coffee. ultra premium aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCukHeFWh0p0U4zgew4w2pDxM82bzEoZ8j4uTtYcr2XPJdmvpKGME1mOpgCb4qCmsLlsvn_McyPFDfcw71e5KNCBR22USnk4pqPKfZddE5utYm5awx-f2KPTEdZPkNwFC40Dm7qHZLKpKVB5CtP5Wm8kD0trZz11Ai8s5CAmUpoIbNk0ioZXcdV5nVH_R0bwbtdbIpceRvgl6HYxq4QoLc2ks0e1KNPsQC_W3UQ0ui0z-Y38X3cbCU"/>
+</div>
+<div class="lg:col-span-7 lg:col-start-6 flex flex-col gap-8">
+<!-- List Item 1 -->
+<div class="menu-list-item border-b border-white/5 pb-8 group cursor-pointer">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface-variant item-title">Panama Geisha Esmeralda</h3>
+<span class="font-headline-md text-headline-md text-on-surface-variant item-price">$24</span>
+</div>
+<div class="flex items-center gap-3 mb-3">
+<span class="border border-secondary/50 text-secondary px-3 py-0.5 rounded-full font-label-caps text-[10px] uppercase tracking-[0.1em]">Limited Allocation</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Boquete, Panama</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant/70 leading-relaxed max-w-xl">
+                                An ethereal cup with explosive aromatics of jasmine, bergamot, and ripe peach. Exceptionally clean finish with a lingering honeyed sweetness.
+                            </p>
+<img alt="Panama Geisha" class="hover-image" data-alt="A delicate porcelain cup filled with light roast coffee resting on a dark slate table. dramatic spotlighting reveals the amber clarity of the liquid. scattered jasmine flowers nearby. high-end moody photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmBNhR6ABtWCCNKSmfNQY-YY2zH4qNR8Xak8rYPQrV8QmMiQzKrxe1K6IesFKsSxp4YbtdF8GuxA01pYcJII0CPWoy2p_whVp_v4Fx_idFmfwhK8zuckStpGzPBaw92BAgSC37lhfgd5vwAdzGry-fkutG6Z9k8ztz2-Sls-BdkoSCDeTULqZnTtbcP5EUwO8peAVMHcbbK8OuHwkMTJPnkL8BlgqIf-BomUOcMuysw3PFh_UlWGI"/>
+</div>
+<!-- List Item 2 -->
+<div class="menu-list-item border-b border-white/5 pb-8 group cursor-pointer">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface-variant item-title">Yemen Mokha Matari</h3>
+<span class="font-headline-md text-headline-md text-on-surface-variant item-price">$18</span>
+</div>
+<div class="flex items-center gap-3 mb-3">
+<span class="border border-secondary/50 text-secondary px-3 py-0.5 rounded-full font-label-caps text-[10px] uppercase tracking-[0.1em]">Ancient Cultivar</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Sanaa, Yemen</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant/70 leading-relaxed max-w-xl">
+                                Wild and complex, presenting deep notes of dark chocolate, dried dates, and a distinctive earthy spice characteristic of its ancient heritage.
+                            </p>
+<img alt="Yemen Mokha" class="hover-image" data-alt="Rich, dark espresso pulling into a ceramic demitasse cup. luxurious crema. dark roasted beans and rustic textured background with moody lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALnMwhYDLwMs0JHorAsUVspYsN8PJfm15liEcbJ9je20K83W0Ptp2wIakhe0pOM5ERLh9OGBQhmJcPcX6-o3iRiURxHByu2Qqkeo8GI7irucaqOEAX6WZvd9seJ5OuLSFdgd0udzK-oT5CwMsDqFUsg0Cv13sob0pQElGaahJ3UVKS9iPFfTjqIR98lz7MvHEKpYV_avC1kH1PIgfmClDsHfJugq3exJU1A_RQiEudWbQ295N3SQg"/>
+</div>
+<!-- List Item 3 -->
+<div class="menu-list-item border-b border-white/5 pb-8 group cursor-pointer">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface-variant item-title">Ethiopia Yirgacheffe Chelba</h3>
+<span class="font-headline-md text-headline-md text-on-surface-variant item-price">$12</span>
+</div>
+<div class="flex items-center gap-3 mb-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Gedeo Zone, Ethiopia</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant/70 leading-relaxed max-w-xl">
+                                A classic natural process Ethiopian. Vibrant acidity structure supporting lush blueberry compote, lavender, and a syrupy mouthfeel.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<div class="sophisticated-divider mb-section-gap"></div>
+<!-- Category 2: Curated Mixology (Bento Grid Style) -->
+<section class="mb-section-gap">
+<div class="text-center mb-16">
+<h2 class="font-display-mobile md:font-display-lg text-headline-lg md:text-display-lg text-primary mb-4">Curated Mixology</h2>
+<p class="font-body-md text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                        Where the art of the barista meets the craft of the mixologist.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="glass-card p-6 flex flex-col h-[500px] group overflow-hidden relative">
+<div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+<img alt="Espresso Martini" class="w-full h-full object-cover opacity-40 mix-blend-overlay" data-alt="A sophisticated espresso martini served in an elegant crystal coupe glass. the dark rich liquid is topped with a perfect velvety foam and three coffee beans. placed on a dark marble bar counter with soft glowing amber lights in the blurred background. premium cinematic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMTyxqJINlwTRzqp5KPR7rv0QabaMAALt9Yk37r5AVyunWFtTqsSyMb4K792feTHW-Az_jHR47oX5ejA44um6tWA6EKZhQpnbfL-UFdCapdhRvN0EToMOyqOeUeQY7N4aDNsoofHr_Ja4YehspaSGAVLhFGoScGVXRm4FOPlHdgFWa7jCcOQJvzLcgAIT-gJYLDHrqw71VJ4J2CqZFyPu_ZCI3ma9fK7WNCrFmrmVWDDHTxOh4RCY"/>
+</div>
+<div class="relative z-10 flex flex-col h-full justify-end">
+<div class="mb-auto">
+<span class="border border-secondary text-secondary px-3 py-1 rounded-full font-label-caps text-[10px] uppercase tracking-[0.1em]">Signature</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">The Midnight Oil</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Cold brew concentrate, vanilla bean infused vodka, amaro, flamed orange peel.</p>
+<span class="font-headline-md text-headline-md text-primary">$22</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="glass-card p-6 flex flex-col h-[500px] group overflow-hidden relative">
+<div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+<img alt="Smoked Old Fashioned" class="w-full h-full object-cover opacity-40 mix-blend-overlay" data-alt="A heavy crystal rocks glass containing a dark liquid and a large clear ice cube stamped with a logo. A wisp of smoke curls from the glass. dark wood table top, moody dramatic lighting, high-end speakeasy aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfz0XWdVrmSyRVIQA9niMNRbw_6Vyy8PPH9MuOp6WxSsYxR9hziL767aIpQhFVjWDSIJMQpVml3tCM_LDRutJ2N3bPZCkHoGnCSQ3sguh5V4_exslEO0Snv_c8ugseEhUdxMOtvDJx-l5H3jcJuTwCULuEONyoOIuxrKih6iE4J9G4Hb2uyTifAMwYm1PXCqiygUCqrRnyVDOfhEUc4lY6o3qcDAhE1Ts_ntbdyIiJZpOxFjzJ7rw"/>
+</div>
+<div class="relative z-10 flex flex-col h-full justify-end">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Smoked Cascara Old Fashioned</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Rye whiskey, cascara syrup, angostura bitters, hickory smoke.</p>
+<span class="font-headline-md text-headline-md text-primary">$24</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="glass-card p-6 flex flex-col h-[500px] group overflow-hidden relative md:col-span-2 lg:col-span-1">
+<div class="absolute inset-0 bg-surface-container-high/50 z-0"></div>
+<div class="relative z-10 flex flex-col h-full justify-center text-center px-4">
+<span class="material-symbols-outlined text-secondary text-5xl mb-4 mx-auto" style="font-variation-settings: 'FILL' 0;">local_bar</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Bespoke Creations</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Speak with our mixologists to craft a custom coffee cocktail tailored to your palate.</p>
+<button class="magnetic-btn border border-secondary text-secondary font-label-caps text-label-caps uppercase tracking-[0.1em] px-6 py-3 rounded-full hover:bg-secondary/10 transition-colors mx-auto inline-block" data-nav="contact.html">
+<span>Inquire at Bar</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main><!-- Footer -->
+<footer class="w-full border-t border-white/5 bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-gutter gap-gutter max-w-container-max mx-auto w-full">
+<a class="font-display-lg text-headline-md text-primary" href="index.html">Brew Haven</a>
+<ul class="flex flex-wrap justify-center gap-6 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Careers</a></li>
+</ul>
+<div class="font-body-md text-[12px] text-on-surface-variant opacity-60">© 2024 Brew Haven. Crafted for the connoisseur.</div>
+</div>
+</footer>
+<!-- Lightbox (used on the Gallery page; harmless elsewhere) -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+<span class="material-symbols-outlined" id="lightbox-close" role="button" tabindex="0" aria-label="Close preview">close</span>
+<img id="lightbox-img" alt=""/>
+</div>
+<script src="js/main.js"></script>
+
+</body>
+</html>
